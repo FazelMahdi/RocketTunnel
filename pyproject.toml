@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=78.1.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rockettunnel"
+version = "0.1.0"
+description = "A portable Linux SSH SOCKS tunnel client"
+requires-python = ">=3.9"
+
+[project.scripts]
+rockettunnel = "rockettunnel.cli:main"
+
+[tool.setuptools]
+packages = ["rockettunnel"]
